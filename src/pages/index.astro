@@ -616,5 +616,17 @@ const jsonLd = {
 		track('directory_reset', { result_count: filteredFacilities.length });
 	});
 
+	// On history navigation (back/forward) browsers restore the <select> values.
+	// The country/city/province options are built by JS, so that restore lands
+	// after init() has already filtered, and it fires no change event - leaving
+	// the controls showing one filter while the grid shows another. Re-sync so
+	// the results always match what the controls say.
+	window.addEventListener('pageshow', () => {
+		updateDropdownOptions('init');
+		applyFilters();
+		visibleLimit = BATCH_SIZE;
+		renderGrid();
+	});
+
 	init()
 </script>
