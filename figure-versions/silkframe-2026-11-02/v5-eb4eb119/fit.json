@@ -1,0 +1,42 @@
+{
+  "home": {
+    "cx": 239,
+    "cy": 158,
+    "scale": 1.9
+  },
+  "nearby": {
+    "cx": 240,
+    "cy": 173,
+    "scale": 1.31
+  },
+  "category": {
+    "cx": 248,
+    "cy": 158,
+    "scale": 1.31
+  },
+  "filter": {
+    "cx": 231,
+    "cy": 165,
+    "scale": 1.72
+  },
+  "search": {
+    "cx": 265,
+    "cy": 154,
+    "scale": 1.69
+  },
+  "clinic": {
+    "cx": 229,
+    "cy": 192,
+    "scale": 1.62
+  },
+  "route": {
+    "cx": 240,
+    "cy": 173,
+    "scale": 1.31
+  },
+  "counter": {
+    "cx": 281,
+    "cy": 191,
+    "scale": 1.72
+  }
+}

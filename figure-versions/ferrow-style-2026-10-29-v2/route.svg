@@ -1,0 +1,53 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="rte-t rte-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="rte-t">Get directions in one tap</title>
+  <desc id="rte-d">An isometric map. A teal route draws from your location to a destination map tile, which then lifts.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes r-seg{0%,8%{opacity:0;scale:.3}22%{opacity:1;scale:1}86%{opacity:1}96%,100%{opacity:0}}
+    @keyframes r-dest{0%,58%{translate:0 0;scale:1}70%{translate:0 -12px;scale:1.05}86%{translate:0 -12px;scale:1.05}96%,100%{translate:0 0;scale:1}}
+    @keyframes r-call{0%,30%{opacity:0;translate:-6px 0}42%{opacity:1;translate:0 0}86%{opacity:1}96%,100%{opacity:0}}
+    @keyframes r-you{0%{opacity:0;scale:.6}8%{opacity:1;scale:1}100%{opacity:1;scale:1}}
+    .you{animation:r-you 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .rseg{animation:r-seg 6s cubic-bezier(.22,1,.36,1) infinite;animation-delay:calc(.2s + var(--s,0) * .34s);transform-box:fill-box;transform-origin:0 100%}
+    .dest{animation:r-dest 6s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .iso-lead{animation:r-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .you,.iso-lead{opacity:1;scale:1;translate:0 0} .rseg{opacity:1;scale:1} .dest{translate:0 -12px;scale:1.05} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <polygon class="fr" points="374.8,203.6 250,266 250,280 374.8,217.6"/>
+  <polygon class="fl" points="94,188 250,266 250,280 94,202"/>
+  <polygon class="ft" points="218.8,125.6 374.8,203.6 250,266 94,188"/>
+  <polygon class="ed2" points="218.8,125.6 374.8,203.6 250,266 94,188"/>
+  <path class="ed" d="M94 188 L94 202 M250 266 L250 280 M374.8 203.6 L374.8 217.6"/>
+  <path class="rd" d="M172 149 L328 227"/><path class="rd" d="M309.8 171.1 L185 233.5"/>
+  <g class="you"><circle cx="161.6" cy="190.6" r="9" fill="none" stroke="var(--iso-line,#85867F)" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".6"/><circle cx="161.6" cy="190.6" r="3.4" class="dot"/></g>
+  <path class="rseg tl-s" style="--s:0;stroke-width:2.6" d="M161.6 190.6 L203.2 195.8"/><path class="rseg tl-s" style="--s:1;stroke-width:2.6" d="M203.2 195.8 L247.4 194.5"/><path class="rseg tl-s" style="--s:2;stroke-width:2.6" d="M247.4 194.5 L283.8 194.5"/><path class="rseg tl-s" style="--s:3;stroke-width:2.6" d="M283.8 194.5 L317.6 195.8"/>
+  <g class="dest">
+    <polygon class="fr" points="369.6,173.6 333.2,191.8 333.2,221.8 369.6,203.6"/>
+    <polygon class="fl" points="291.6,171 333.2,191.8 333.2,221.8 291.6,201"/>
+    <polygon class="ft" points="328,152.8 369.6,173.6 333.2,191.8 291.6,171"/>
+    <polygon class="ed2" points="328,152.8 369.6,173.6 333.2,191.8 291.6,171"/>
+    <path class="tl-s" d="M330.6 176.3 L330.6 162.3"/><circle class="tl-s" cx="330.6" cy="162.3" r="4.4" fill="var(--iso-paper,#ECEEE8)"/><circle class="tl-f" cx="330.6" cy="162.3" r="1.9"/>
+  </g>
+  <g class="iso-lead"><path class="lead" d="M96 44 L231.8 194.5"/>
+    <circle class="dot" cx="231.8" cy="194.5" r="1.8"/>
+    <rect class="pill" x="40" y="28" width="68" height="22" rx="11"/>
+    <text class="iso-label" x="52" y="43">ROUTE</text></g>
+</svg>

@@ -1,0 +1,37 @@
+/* Host bridge for the Panel Locator step figures (Silkframe line-iso SVGs).
+   Each figure carries its own geometry, palette defaults and @keyframes inside
+   an @scope block; the page only re-skins it through the --illos-* tokens:
+   ground, paper (the top faces), ink and one accent, plus the light/dark face
+   knob --illos-d. */
+.iso-fig{
+  --illos-ground: var(--surface-2);
+  --illos-paper: var(--surface);
+  --illos-ink: var(--fg);
+  --illos-accent: var(--accent);
+  --illos-d: 0;
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .iso-fig{ --illos-d: 1 } }
+:root[data-theme="dark"] .iso-fig{ --illos-d: 1 }
+.iso-fig > svg{ display:block; width:100%; height:auto }
+/* Nothing plays on its own. Each figure is paused on its rest frame (the SVG
+   defaults --illos-play to paused and parks itself there). Hover, keyboard
+   focus, or on a touch screen being in the middle of the view, plays it and
+   lifts its key layer (--illos-hover); iso.js adds .is-playing and winds the
+   story back to rest when that ends. Without iso.js the :hover / :focus rules
+   below still play it; it then simply stops where it is. */
+@media (hover: hover){
+  .iso-fig:hover{ --illos-hover: 1 }
+  html:not(.iso-js) .iso-fig:hover{ --illos-play: running }
+}
+.iso-fig:focus-visible, .iso-fig.is-active{ --illos-hover: 1 }
+html:not(.iso-js) .iso-fig:focus-visible{ --illos-play: running }
+.iso-fig.is-playing{ --illos-play: running }
+.iso-fig:focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px }
+.iso-fig{ -webkit-tap-highlight-color: transparent }
+/* Callout chips and their guides hide when the figure container gets narrow. */
+@container (max-width: 360px){
+  .iso-fig .lbl{ display:none }
+}

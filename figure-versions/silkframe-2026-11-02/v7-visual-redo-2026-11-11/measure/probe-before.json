@@ -1,0 +1,333 @@
+{
+ "desktop": [
+  {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  {
+   "label": "idle top (hero: aurora + phone)",
+   "frames": {
+    "n": 240,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0,
+    "RecalcStyleCount": 60.3,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 18.5,
+    "ScriptDuration": 4.7,
+    "TaskDuration": 72.2
+   }
+  },
+  {
+   "label": "idle top, aurora canvas hidden (still drawing)",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 60.7,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 14.7,
+    "ScriptDuration": 3.1,
+    "TaskDuration": 57.7
+   }
+  },
+  {
+   "label": "idle top, aurora hidden + CTA tap ring off",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 0.3,
+    "LayoutDuration": 0.1,
+    "RecalcStyleDuration": 0.3,
+    "ScriptDuration": 2.3,
+    "TaskDuration": 18.9
+   }
+  },
+  {
+   "playing": [
+    "running",
+    "running",
+    "running",
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused"
+   ]
+  },
+  {
+   "label": "idle at steps (figures animating)",
+   "frames": {
+    "n": 300,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 44,
+    "RecalcStyleCount": 60.2,
+    "LayoutDuration": 4.5,
+    "RecalcStyleDuration": 15.3,
+    "ScriptDuration": 1.9,
+    "TaskDuration": 98
+   }
+  },
+  {
+   "runningAnims": 14
+  },
+  {
+   "label": "idle at steps, figures force-paused",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 0.3,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 0.9,
+    "ScriptDuration": 1.2,
+    "TaskDuration": 17.5
+   }
+  },
+  {
+   "scrollHeight": 4132
+  },
+  {
+   "label": "wheel scroll full page",
+   "frames": {
+    "n": 418,
+    "avg": 16.75,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 50,
+    "over20": 1,
+    "over34": 1
+   },
+   "perSec": {
+    "LayoutCount": 62.7,
+    "RecalcStyleCount": 74.7,
+    "LayoutDuration": 5.1,
+    "RecalcStyleDuration": 24.7,
+    "ScriptDuration": 2.3,
+    "TaskDuration": 157.3
+   }
+  },
+  {
+   "cls": {
+    "total": 0.0001,
+    "entries": [
+     {
+      "v": 0.0001,
+      "t": 251,
+      "src": [
+       "UL",
+       "u-prov"
+      ]
+     }
+    ]
+   },
+   "longtasks": [
+    {
+     "d": 55,
+     "t": 22342
+    }
+   ]
+  }
+ ],
+ "mobile": [
+  {
+   "gpu": "ANGLE (Apple, ANGLE Metal Renderer: Apple M1, Unspecified Version)"
+  },
+  {
+   "label": "idle top (hero: aurora + phone)",
+   "frames": {
+    "n": 240,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0,
+    "RecalcStyleCount": 60.3,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 21.9,
+    "ScriptDuration": 5.2,
+    "TaskDuration": 84.3
+   }
+  },
+  {
+   "label": "idle top, aurora canvas hidden (still drawing)",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 60.3,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 13.1,
+    "ScriptDuration": 2.8,
+    "TaskDuration": 51.8
+   }
+  },
+  {
+   "label": "idle top, aurora hidden + CTA tap ring off",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 0.3,
+    "LayoutDuration": 0.1,
+    "RecalcStyleDuration": 0.3,
+    "ScriptDuration": 2.9,
+    "TaskDuration": 23.3
+   }
+  },
+  {
+   "playing": [
+    "running",
+    "running",
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused",
+    "paused"
+   ]
+  },
+  {
+   "label": "idle at steps (figures animating)",
+   "frames": {
+    "n": 300,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 44,
+    "RecalcStyleCount": 60.2,
+    "LayoutDuration": 4.3,
+    "RecalcStyleDuration": 12.4,
+    "ScriptDuration": 1.9,
+    "TaskDuration": 93.6
+   }
+  },
+  {
+   "runningAnims": 8
+  },
+  {
+   "label": "idle at steps, figures force-paused",
+   "frames": {
+    "n": 180,
+    "avg": 16.67,
+    "p50": 16.7,
+    "p95": 16.7,
+    "p99": 16.8,
+    "max": 16.8,
+    "over20": 0,
+    "over34": 0
+   },
+   "perSec": {
+    "LayoutCount": 0.3,
+    "RecalcStyleCount": 0.3,
+    "LayoutDuration": 0,
+    "RecalcStyleDuration": 0.6,
+    "ScriptDuration": 1.1,
+    "TaskDuration": 16.4
+   }
+  },
+  {
+   "scrollHeight": 6488
+  },
+  {
+   "label": "wheel scroll full page",
+   "frames": {
+    "n": 418,
+    "avg": 16.75,
+    "p50": 16.7,
+    "p95": 16.8,
+    "p99": 16.8,
+    "max": 49.9,
+    "over20": 1,
+    "over34": 1
+   },
+   "perSec": {
+    "LayoutCount": 50,
+    "RecalcStyleCount": 73.1,
+    "LayoutDuration": 4.5,
+    "RecalcStyleDuration": 20.8,
+    "ScriptDuration": 2.3,
+    "TaskDuration": 148.2
+   }
+  },
+  {
+   "cls": {
+    "total": 0,
+    "entries": []
+   },
+   "longtasks": [
+    {
+     "d": 54,
+     "t": 22184
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "overflow": {
+  "360": {
+   "scrollW": 360,
+   "innerW": 360,
+   "chips": [
+    "none",
+    "none"
+   ]
+  },
+  "390": {
+   "scrollW": 390,
+   "innerW": 390,
+   "chips": [
+    "none",
+    "none"
+   ]
+  },
+  "768": {
+   "scrollW": 768,
+   "innerW": 768,
+   "chips": [
+    "none",
+    "none"
+   ]
+  },
+  "900": {
+   "scrollW": 900,
+   "innerW": 900,
+   "chips": [
+    "none",
+    "none"
+   ]
+  },
+  "1100": {
+   "scrollW": 1100,
+   "innerW": 1100,
+   "chips": [
+    "flex",
+    "flex"
+   ]
+  },
+  "1440": {
+   "scrollW": 1440,
+   "innerW": 1440,
+   "chips": [
+    "flex",
+    "flex"
+   ]
+  }
+ },
+ "revealStart": {
+  "secHeadTravelPx": 28,
+  "secHeadTransition": "0.6s, 0.7s / cubic-bezier(0.22, 1, 0.36, 1), cubic-bezier(0.22, 1, 0.36, 1)",
+  "stepTravelPx": 28,
+  "stepOpacity": "0",
+  "tagged": 11
+ },
+ "phase": [
+  {
+   "i": 0,
+   "play": "running",
+   "clockMs": 4370
+  },
+  {
+   "i": 1,
+   "play": "running",
+   "clockMs": 3871
+  },
+  {
+   "i": 2,
+   "play": "running",
+   "clockMs": 3372
+  }
+ ],
+ "phaseLagMs": [
+  499,
+  499
+ ],
+ "frames6xSteps": {
+  "n": 240,
+  "avg": 16.67,
+  "max": 16.8,
+  "over20": 0
+ },
+ "frames6xHero": {
+  "n": 240,
+  "avg": 16.67,
+  "max": 16.8,
+  "over20": 0
+ },
+ "heroDriftAt360": {
+  "frame": "0px -17px",
+  "chipA": "0px -42px",
+  "chipB": "0px -4px"
+ },
+ "revealEnd": {
+  "stuckHidden": 0,
+  "steps": "1,1,1,1,1,1,1,1"
+ },
+ "hover": {
+  "liftPx": 15.81,
+  "framesFromFirstMoveToHalf": 3,
+  "framesFromFirstMoveTo90pct": 10
+ },
+ "errors": [],
+ "reduced": {
+  "running": 0,
+  "hidden": 0
+ }
+}

@@ -1,0 +1,68 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="nb-t nb-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="nb-t">Panel clinics appear on the map around you</title>
+  <desc id="nb-d">An isometric map tile. Pins for nearby panel clinics drop in one by one; the nearest one, 0.4 km away, is teal and pulses. A grey dot marks your location at the centre.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.65 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+
+    @keyframes nb-pop{0%{opacity:0;translate:0 -16px;scale:.4}14%{opacity:1;translate:0 0;scale:1}80%{opacity:1;translate:0 0;scale:1}92%,100%{opacity:0;translate:0 -8px;scale:.5}}
+    @keyframes nb-pulse{0%,100%{scale:1}50%{scale:1.12}}
+    @keyframes nb-ring{0%{opacity:.55;scale:.55}70%,100%{opacity:0;scale:1.6}}
+    .pin{animation:nb-pop 5s ease-in-out infinite;animation-delay:calc(var(--i,0) * -1.15s);transform-box:fill-box;transform-origin:50% 100%}
+    .near{animation:nb-pulse 1.9s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .near-ring{animation:nb-ring 1.9s ease-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    @media (prefers-reduced-motion:reduce){ .pin{opacity:1;translate:0 0;scale:1} .near-ring{opacity:0} }
+  }</style>
+  <polygon class="fr" points="402,197 240,278 240,294 402,213"/>
+  <polygon class="fl" points="78,197 240,278 240,294 78,213"/>
+  <polygon class="ft" points="240,116 402,197 240,278 78,197"/>
+  <polygon class="ed2" points="240,116 402,197 240,278 78,197"/>
+  <path class="ed" d="M78 197 L78 213 M240 278 L240 294 M402 197 L402 213"/>
+  <path class="rd" d="M186 143 L348 224"/><path class="rd" d="M307.5 149.8 L145.5 230.8"/><path class="rd" d="M121.2 191.6 L353.4 194.3"/>
+  <g><circle cx="240" cy="197" r="9" fill="none" stroke="var(--iso-line,#85867F)" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".6"/>
+     <circle cx="240" cy="197" r="3.4" class="dot"/></g>
+  <g class="pin" style="--i:1">
+      <ellipse class="dot" cx="234.6" cy="153.8" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M234.6 153.8 L234.6 129.8"/>
+      <circle class="tl-s" cx="234.6" cy="129.8" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="234.6" cy="129.8" r="2.1"/>
+    </g>
+  <g class="pin" style="--i:2">
+      <ellipse class="dot" cx="321" cy="202.4" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M321 202.4 L321 178.4"/>
+      <circle class="tl-s" cx="321" cy="178.4" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="321" cy="178.4" r="2.1"/>
+    </g>
+  <g class="pin" style="--i:3">
+      <ellipse class="dot" cx="169.8" cy="194.3" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M169.8 194.3 L169.8 170.3"/>
+      <circle class="tl-s" cx="169.8" cy="170.3" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="169.8" cy="170.3" r="2.1"/>
+    </g>
+  <ellipse class="dot" cx="280.5" cy="195.7" rx="3.6" ry="1.9" opacity=".5"/>
+    <circle class="near-ring tl-s" cx="280.5" cy="165.7" r="10.5" opacity="0"/>
+    <g class="near">
+      <path class="tl-s" d="M280.5 195.7 L280.5 165.7"/>
+      <circle class="tl-f" cx="280.5" cy="165.7" r="6.5"/>
+      <circle cx="280.5" cy="165.7" r="2.6" fill="var(--iso-paper,#ECEEE8)"/>
+    </g>
+  <g class="iso-lead"><path class="lead" d="M287 163.7 L350.5 131.7"/>
+    <circle class="dot" cx="287" cy="163.7" r="1.8"/>
+    <rect class="pill" x="346.5" y="115.69999999999999" width="86" height="22" rx="11"/>
+    <text class="iso-label" x="358.5" y="130.7">0.4 KM</text></g>
+</svg>

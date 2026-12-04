@@ -1,0 +1,42 @@
+[
+  {
+    "mode": "normal",
+    "width": 1280,
+    "horizontalScroll": false,
+    "allSvgWithinBox": true,
+    "svgCount": 8,
+    "labelOpacityMin": 1,
+    "labelOpacityMax": 1,
+    "consoleErrors": []
+  },
+  {
+    "mode": "normal",
+    "width": 390,
+    "horizontalScroll": false,
+    "allSvgWithinBox": true,
+    "svgCount": 8,
+    "labelOpacityMin": 0,
+    "labelOpacityMax": 0,
+    "consoleErrors": []
+  },
+  {
+    "mode": "reduced",
+    "width": 1280,
+    "horizontalScroll": false,
+    "allSvgWithinBox": true,
+    "svgCount": 8,
+    "labelOpacityMin": 1,
+    "labelOpacityMax": 1,
+    "consoleErrors": []
+  },
+  {
+    "mode": "reduced",
+    "width": 390,
+    "horizontalScroll": false,
+    "allSvgWithinBox": true,
+    "svgCount": 8,
+    "labelOpacityMin": 0,
+    "labelOpacityMax": 0,
+    "consoleErrors": []
+  }
+]

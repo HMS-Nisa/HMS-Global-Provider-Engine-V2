@@ -1,0 +1,61 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="cli-t cli-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="cli-t">Tap a clinic to open its card</title>
+  <desc id="cli-d">An isometric clinic building with a card rising above it. Name, distance and opening-hours lines fill in, and a teal covered badge appears.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes cl-card{0%,16%{opacity:0;translate:0 30px;scale:.94}34%{opacity:1;translate:0 0;scale:1}88%{opacity:1;translate:0 0;scale:1}98%,100%{opacity:0;translate:0 14px;scale:.96}}
+    @keyframes cl-line{0%,38%{scale:0 1}52%{scale:1 1}88%{scale:1 1}98%,100%{scale:1 1;opacity:0}}
+    @keyframes cl-check{0%,64%{opacity:0;scale:0}74%{opacity:1;scale:1.15}80%{scale:1}88%{opacity:1}98%,100%{opacity:0;scale:.6}}
+    @keyframes cl-call{0%,66%{opacity:0;translate:6px 0}78%{opacity:1;translate:0 0}88%{opacity:1}98%,100%{opacity:0}}
+    @keyframes cl-bldg{0%{opacity:0;translate:0 10px}10%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+    .bldg{animation:cl-bldg 6s ease-out infinite}
+    .card{animation:cl-card 6s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .cline{animation:cl-line 6s cubic-bezier(.22,1,.36,1) infinite;animation-delay:calc(var(--l,0) * .12s);transform-box:fill-box;transform-origin:0 50%}
+    .check{animation:cl-check 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .iso-lead{animation:cl-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .bldg,.card,.iso-lead{opacity:1;translate:0 0;scale:1} .cline{scale:1 1;opacity:1} .check{opacity:1;scale:1} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <polygon class="fr" points="338.4,221.4 255.2,263 255.2,275 338.4,233.4"/>
+  <polygon class="fl" points="120,195.4 255.2,263 255.2,275 120,207.4"/>
+  <polygon class="ft" points="203.2,153.8 338.4,221.4 255.2,263 120,195.4"/>
+  <polygon class="ed2" points="203.2,153.8 338.4,221.4 255.2,263 120,195.4"/>
+  <path class="ed" d="M120 195.4 L120 207.4 M255.2 263 L255.2 275 M338.4 221.4 L338.4 233.4"/>
+  <g class="bldg">
+    <polygon class="fr" points="247.4,134.1 205.8,154.9 205.8,214.9 247.4,194.1"/>
+    <polygon class="fl" points="164.2,134.1 205.8,154.9 205.8,214.9 164.2,194.1"/>
+    <polygon class="ft" points="205.8,113.3 247.4,134.1 205.8,154.9 164.2,134.1"/>
+    <polygon class="ed2" points="205.8,113.3 247.4,134.1 205.8,154.9 164.2,134.1"/>
+    <path class="ed" d="M164.2 134.1 L164.2 194.1 M205.8 154.9 L205.8 214.9 M247.4 134.1 L247.4 194.1"/>
+    <path class="ed2" style="stroke-width:2.4" d="M179 182.5 L179 194.5 M173 188.5 L185 188.5"/>
+  </g>
+  <g class="card">
+    <polygon class="rf" points="278.6,12.9 361.8,54.5 312.4,79.2 229.2,37.6"/>
+    <polygon class="ed2" points="278.6,12.9 361.8,54.5 312.4,79.2 229.2,37.6"/>
+    <path class="cline ed2" style="--l:0;stroke-width:2" style="--l:0" d="M276 22 L341 54.5"/>
+    <path class="cline ed" style="--l:1" d="M264.3 27.9 L313.7 52.6"/>
+    <path class="cline ed" style="--l:2" d="M252.6 33.7 L307.2 61"/>
+    <g class="check"><circle class="tl-f" cx="313.7" cy="68.2" r="9"/><path d="M309.7 68.2 l3 3 l5 -6" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g>
+  </g>
+  <g class="iso-lead"><path class="lead" d="M353.7 48.2 L322.7 68.2"/>
+    <circle class="dot" cx="322.7" cy="68.2" r="1.8"/>
+    <rect class="pill" x="349.7" y="36.2" width="92" height="22" rx="11"/>
+    <text class="iso-label" x="361.7" y="51.2">COVERED</text></g>
+</svg>

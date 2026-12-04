@@ -1,0 +1,490 @@
+{
+ "li-home": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 5,
+  "tracks": {
+   "press": {
+    "travelPx": 5.5,
+    "peakPxPerFrame": 0.8,
+    "movingFrames": 38,
+    "crawlFrames": 17,
+    "framesToHalfPx": 3,
+    "stillPct": 89,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0.98,
+    "movingFrames": 334,
+    "crawlFrames": 309,
+    "framesToHalfPx": 1,
+    "stillPct": 7,
+    "seam": 0
+   },
+   "shade": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "drop": {
+    "travelPx": 25.1,
+    "peakPxPerFrame": 2.51,
+    "movingFrames": 129,
+    "crawlFrames": 22,
+    "framesToHalfPx": 3,
+    "stillPct": 64,
+    "seam": 0
+   },
+   "map": {
+    "travelPx": 52.4,
+    "peakPxPerFrame": 2.62,
+    "movingFrames": 129,
+    "crawlFrames": 21,
+    "framesToHalfPx": 3,
+    "stillPct": 64,
+    "seam": 0
+   },
+   "pop": {
+    "travelPx": 67.7,
+    "peakPxPerFrame": 7.96,
+    "movingFrames": 155,
+    "crawlFrames": 20,
+    "framesToHalfPx": 3,
+    "stillPct": 57,
+    "seam": 0
+   }
+  }
+ },
+ "li-nearby": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 1,
+  "tracks": {
+   "radar": {
+    "travelPx": 0,
+    "peakPxPerFrame": 1.45,
+    "movingFrames": 339,
+    "crawlFrames": 43,
+    "framesToHalfPx": 1,
+    "stillPct": 6,
+    "seam": 0
+   },
+   "way": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "p0": {
+    "travelPx": 7.5,
+    "peakPxPerFrame": 1.36,
+    "movingFrames": 46,
+    "crawlFrames": 19,
+    "framesToHalfPx": 1,
+    "stillPct": 87,
+    "seam": 0
+   },
+   "p1": {
+    "travelPx": 7.5,
+    "peakPxPerFrame": 1.46,
+    "movingFrames": 46,
+    "crawlFrames": 19,
+    "framesToHalfPx": 1,
+    "stillPct": 87,
+    "seam": 0
+   },
+   "p2": {
+    "travelPx": 7.5,
+    "peakPxPerFrame": 1.44,
+    "movingFrames": 47,
+    "crawlFrames": 21,
+    "framesToHalfPx": 2,
+    "stillPct": 87,
+    "seam": 0
+   },
+   "np": {
+    "travelPx": 13.8,
+    "peakPxPerFrame": 2.25,
+    "movingFrames": 92,
+    "crawlFrames": 44,
+    "framesToHalfPx": 1,
+    "stillPct": 74,
+    "seam": 0
+   }
+  }
+ },
+ "li-category": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 5,
+  "tracks": {
+   "gp": {
+    "travelPx": 13.3,
+    "peakPxPerFrame": 1.56,
+    "movingFrames": 84,
+    "crawlFrames": 36,
+    "framesToHalfPx": 3,
+    "stillPct": 77,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0.63,
+    "movingFrames": 333,
+    "crawlFrames": 313,
+    "framesToHalfPx": 1,
+    "stillPct": 8,
+    "seam": 0
+   },
+   "off": {
+    "travelPx": 2.6,
+    "peakPxPerFrame": 0.3,
+    "movingFrames": 83,
+    "crawlFrames": 54,
+    "framesToHalfPx": 6,
+    "stillPct": 77,
+    "seam": 0
+   },
+   "on0": {
+    "travelPx": 12.5,
+    "peakPxPerFrame": 2.08,
+    "movingFrames": 92,
+    "crawlFrames": 47,
+    "framesToHalfPx": 2,
+    "stillPct": 74,
+    "seam": 0
+   },
+   "on1": {
+    "travelPx": 12.5,
+    "peakPxPerFrame": 2.05,
+    "movingFrames": 92,
+    "crawlFrames": 46,
+    "framesToHalfPx": 1,
+    "stillPct": 74,
+    "seam": 0
+   }
+  }
+ },
+ "li-filter": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 16,
+  "tracks": {
+   "sw0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "k0": {
+    "travelPx": 42,
+    "peakPxPerFrame": 4.87,
+    "movingFrames": 51,
+    "crawlFrames": 4,
+    "framesToHalfPx": 2,
+    "stillPct": 86,
+    "seam": 0
+   },
+   "sw1": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "k1": {
+    "travelPx": 42,
+    "peakPxPerFrame": 4.87,
+    "movingFrames": 51,
+    "crawlFrames": 4,
+    "framesToHalfPx": 1,
+    "stillPct": 86,
+    "seam": 0
+   },
+   "apply": {
+    "travelPx": 5.6,
+    "peakPxPerFrame": 0.8,
+    "movingFrames": 39,
+    "crawlFrames": 17,
+    "framesToHalfPx": 3,
+    "stillPct": 89,
+    "seam": 0
+   },
+   "ok": {
+    "travelPx": 5.6,
+    "peakPxPerFrame": 0.8,
+    "movingFrames": 81,
+    "crawlFrames": 39,
+    "framesToHalfPx": 3,
+    "stillPct": 78,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 1.18,
+    "movingFrames": 251,
+    "crawlFrames": 224,
+    "framesToHalfPx": 1,
+    "stillPct": 30,
+    "seam": 0
+   }
+  }
+ },
+ "li-search": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 29,
+  "tracks": {
+   "l0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l1": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l2": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l3": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l4": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l5": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "l6": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "best": {
+    "travelPx": 9.1,
+    "peakPxPerFrame": 1.14,
+    "movingFrames": 88,
+    "crawlFrames": 38,
+    "framesToHalfPx": 3,
+    "stillPct": 76,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 1.18,
+    "movingFrames": 121,
+    "crawlFrames": 22,
+    "framesToHalfPx": 2,
+    "stillPct": 66,
+    "seam": 0
+   },
+   "row1": {
+    "travelPx": 8.7,
+    "peakPxPerFrame": 1.1,
+    "movingFrames": 48,
+    "crawlFrames": 20,
+    "framesToHalfPx": 3,
+    "stillPct": 87,
+    "seam": 0
+   }
+  }
+ },
+ "li-clinic": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 4,
+  "tracks": {
+   "shade": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0.94,
+    "movingFrames": 340,
+    "crawlFrames": 316,
+    "framesToHalfPx": 1,
+    "stillPct": 6,
+    "seam": 0
+   },
+   "tp": {
+    "travelPx": 7.6,
+    "peakPxPerFrame": 1.4,
+    "movingFrames": 46,
+    "crawlFrames": 19,
+    "framesToHalfPx": 1,
+    "stillPct": 87,
+    "seam": 0
+   },
+   "drop": {
+    "travelPx": 18.2,
+    "peakPxPerFrame": 1.82,
+    "movingFrames": 121,
+    "crawlFrames": 25,
+    "framesToHalfPx": 3,
+    "stillPct": 66,
+    "seam": 0
+   },
+   "card": {
+    "travelPx": 42.5,
+    "peakPxPerFrame": 2.13,
+    "movingFrames": 121,
+    "crawlFrames": 22,
+    "framesToHalfPx": 2,
+    "stillPct": 66,
+    "seam": 0
+   },
+   "tick": {
+    "travelPx": 42.5,
+    "peakPxPerFrame": 2.17,
+    "movingFrames": 151,
+    "crawlFrames": 38,
+    "framesToHalfPx": 2,
+    "stillPct": 58,
+    "seam": 0
+   }
+  }
+ },
+ "li-route": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 38,
+  "tracks": {
+   "way": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "dest": {
+    "travelPx": 13.8,
+    "peakPxPerFrame": 2.18,
+    "movingFrames": 92,
+    "crawlFrames": 44,
+    "framesToHalfPx": 1,
+    "stillPct": 74,
+    "seam": 0
+   },
+   "r0": {
+    "travelPx": 13.8,
+    "peakPxPerFrame": 2.18,
+    "movingFrames": 207,
+    "crawlFrames": 135,
+    "framesToHalfPx": 1,
+    "stillPct": 43,
+    "seam": 0
+   }
+  }
+ },
+ "li-counter": {
+  "cycleMs": 6000,
+  "cssPxPerUnit": 0.92,
+  "figureStillPct": 6,
+  "tracks": {
+   "shade": {
+    "travelPx": 0,
+    "peakPxPerFrame": 0,
+    "movingFrames": 0,
+    "crawlFrames": 0,
+    "framesToHalfPx": -1,
+    "stillPct": 100,
+    "seam": 0
+   },
+   "drop": {
+    "travelPx": 18.8,
+    "peakPxPerFrame": 2.19,
+    "movingFrames": 108,
+    "crawlFrames": 21,
+    "framesToHalfPx": 3,
+    "stillPct": 70,
+    "seam": 0
+   },
+   "card": {
+    "travelPx": 37.5,
+    "peakPxPerFrame": 2.19,
+    "movingFrames": 108,
+    "crawlFrames": 21,
+    "framesToHalfPx": 3,
+    "stillPct": 70,
+    "seam": 0
+   },
+   "scan": {
+    "travelPx": 67.8,
+    "peakPxPerFrame": 2.26,
+    "movingFrames": 313,
+    "crawlFrames": 28,
+    "framesToHalfPx": 3,
+    "stillPct": 13,
+    "seam": 0
+   },
+   "ok": {
+    "travelPx": 37.5,
+    "peakPxPerFrame": 2.19,
+    "movingFrames": 146,
+    "crawlFrames": 37,
+    "framesToHalfPx": 3,
+    "stillPct": 59,
+    "seam": 0
+   }
+  }
+ }
+}

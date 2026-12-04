@@ -1,0 +1,79 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="hm-t hm-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="hm-t">Open the app and tap Find panel</title>
+  <desc id="hm-d">An isometric phone on its home screen. The Find panel tile is highlighted in teal, a tap ripple fires on it, and the map screen lifts up off the phone.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes h-ph{0%{opacity:0;translate:0 14px;scale:.96}10%{opacity:1;translate:0 0;scale:1}100%{opacity:1;translate:0 0;scale:1}}
+    @keyframes h-tile{0%,4%{opacity:0;scale:.6}14%{opacity:1;scale:1}100%{opacity:1;scale:1}}
+    @keyframes h-press{0%,30%{scale:1}35%{scale:.9}42%{scale:1}100%{scale:1}}
+    @keyframes h-ripple{0%,30%{opacity:0;scale:.5}36%{opacity:.7;scale:1}52%{opacity:0;scale:2.2}100%{opacity:0;scale:2.2}}
+    @keyframes h-map{0%,46%{opacity:0;translate:0 26px;scale:.9}62%{opacity:1;translate:0 0;scale:1}88%{opacity:1;translate:0 0;scale:1}98%,100%{opacity:0;translate:0 10px;scale:.95}}
+    @keyframes h-call{0%,34%{opacity:0;translate:-8px 0}44%{opacity:1;translate:0 0}88%{opacity:1;translate:0 0}98%,100%{opacity:0;translate:-6px 0}}
+    .phbody{animation:h-ph 6s ease-out infinite}
+    .tile{animation:h-tile 6s cubic-bezier(.34,1.56,.64,1) infinite;animation-delay:calc(var(--t,0) * .09s);transform-box:fill-box;transform-origin:50% 50%}
+    .tile:nth-child(odd){}
+    .findtile{animation:h-press 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .ripple{animation:h-ripple 6s ease-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .mapplane{animation:h-map 6s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .iso-lead{animation:h-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .phbody,.tile,.mapplane,.iso-lead{opacity:1;translate:0 0;scale:1} .ripple{opacity:0} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <g class="phbody">
+    <polygon class="fr" points="335,134.5 205,199.5 205,208.5 335,143.5"/>
+    <polygon class="fl" points="145,169.5 205,199.5 205,208.5 145,178.5"/>
+    <polygon class="ft" points="275,104.5 335,134.5 205,199.5 145,169.5"/>
+    <polygon class="ed2" points="275,104.5 335,134.5 205,199.5 145,169.5"/>
+    <path class="ed" d="M145 169.5 L145 178.5 M205 199.5 L205 208.5 M335 134.5 L335 143.5"/>
+    <polygon class="ed" points="272,110.5 323,136 208,193.5 157,168"/>
+    <path class="ed" style="stroke-width:1.4;opacity:.7" d="M268.3 116.6 L288.3 126.6"/>
+    <g class="findtile"><g class="tile" style="--t:0">
+      <polygon class="tl-soft" points="246.3,127.6 265,137 245,147 226.3,137.6"/>
+      <polygon class="tl-s" points="246.3,127.6 265,137 245,147 226.3,137.6"/>
+      <path class="tl-s" style="stroke-width:1.6" d="M241.3 135.1 L250 139.5"/>
+    </g><g class="tile" style="--t:1">
+      <polygon class="rf" points="270,139.5 288.8,148.9 268.8,158.9 250,149.5"/>
+      <polygon class="ed" points="270,139.5 288.8,148.9 268.8,158.9 250,149.5"/>
+      <path class="ed2" style="stroke-width:1.4" d="M265 147 L273.8 151.4"/>
+    </g><g class="tile" style="--t:2">
+      <polygon class="rf" points="220,140.8 238.8,150.1 218.8,160.1 200,150.8"/>
+      <polygon class="ed" points="220,140.8 238.8,150.1 218.8,160.1 200,150.8"/>
+      <path class="ed2" style="stroke-width:1.4" d="M215 148.3 L223.8 152.6"/>
+    </g><g class="tile" style="--t:3">
+      <polygon class="rf" points="243.8,152.6 262.5,162 242.5,172 223.8,162.6"/>
+      <polygon class="ed" points="243.8,152.6 262.5,162 242.5,172 223.8,162.6"/>
+      <path class="ed2" style="stroke-width:1.4" d="M238.8 160.1 L247.5 164.5"/>
+    </g>
+    <circle class="ripple tl-s" cx="245.5" cy="137.3" r="6" opacity="0"/>
+  </g>
+  <g class="mapplane">
+    <polygon class="ft" points="277.5,48.8 322.5,71.3 277.5,93.8 232.5,71.3"/>
+    <polygon class="ed2" points="277.5,48.8 322.5,71.3 277.5,93.8 232.5,71.3"/>
+    <path class="rd" d="M260 57.5 L305 80"/>
+    <path class="rd" d="M297.5 58.8 L252.5 81.3"/>
+    <path class="tl-s" d="M277.5 71.3 L277.5 55.3"/>
+    <circle class="tl-s" cx="277.5" cy="55.3" r="4.4" fill="var(--iso-paper,#ECEEE8)"/>
+    <circle class="tl-f" cx="277.5" cy="55.3" r="1.9"/>
+  </g>
+  <g class="iso-lead"><path class="lead" d="M96 280 L241.8 139.1"/>
+    <circle class="dot" cx="241.8" cy="139.1" r="1.8"/>
+    <rect class="pill" x="36" y="264" width="112" height="22" rx="11"/>
+    <text class="iso-label" x="48" y="279">FIND PANEL</text></g>
+</svg>

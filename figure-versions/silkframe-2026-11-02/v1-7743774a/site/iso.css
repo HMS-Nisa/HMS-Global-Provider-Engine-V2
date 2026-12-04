@@ -1,0 +1,20 @@
+/* Host bridge for the Panel Locator step figures (Silkframe line-iso SVGs).
+   Each figure carries its own geometry, palette defaults and @keyframes inside
+   an @scope block; the page only re-skins it through the --illos-* tokens:
+   ground, ink and one accent, plus the light/dark face knob --illos-d. */
+.iso-fig{
+  --illos-ground: var(--surface-2);
+  --illos-ink: var(--fg);
+  --illos-accent: var(--accent);
+  --illos-d: 0;
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .iso-fig{ --illos-d: 1 } }
+:root[data-theme="dark"] .iso-fig{ --illos-d: 1 }
+.iso-fig > svg{ display:block; width:100%; height:auto }
+/* Callout chips and their guides hide when the figure container gets narrow. */
+@container (max-width: 360px){
+  .iso-fig .lbl{ display:none }
+}

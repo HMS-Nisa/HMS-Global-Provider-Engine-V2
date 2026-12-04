@@ -1,0 +1,11 @@
+{
+  // STAGING-ONLY preview worker for the Panel Locator prototype.
+  // Separate worker from production (global-healthmetrics); served ONLY on its
+  // own workers.dev URL. No custom domain, no routes, no DNS. Deploy exclusively
+  // with: npx wrangler deploy -c wrangler.staging.jsonc
+  "name": "global-healthmetrics-staging",
+  "account_id": "8e292940df0e13870c713d7fe7c5eb78",
+  "compatibility_date": "2026-10-01",
+  "workers_dev": true,
+  "assets": { "directory": "./.staging-site" }
+}

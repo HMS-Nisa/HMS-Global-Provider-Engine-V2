@@ -1,0 +1,29 @@
+/* Host bridge for the Panel Locator step figures (Silkframe line-iso SVGs).
+   Each figure carries its own geometry, palette defaults and @keyframes inside
+   an @scope block; the page only re-skins it through the --illos-* tokens:
+   ground, paper (the top faces), ink and one accent, plus the light/dark face
+   knob --illos-d. */
+.iso-fig{
+  --illos-ground: var(--surface-2);
+  --illos-paper: var(--surface);
+  --illos-ink: var(--fg);
+  --illos-accent: var(--accent);
+  --illos-d: 0;
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .iso-fig{ --illos-d: 1 } }
+:root[data-theme="dark"] .iso-fig{ --illos-d: 1 }
+.iso-fig > svg{ display:block; width:100%; height:auto }
+/* Hover, keyboard focus or a tap lifts each figure's key layer off its base
+   (the SVG reads --illos-hover); it settles back when the state ends. The idle
+   loop keeps running underneath, so nothing freezes half-drawn. */
+@media (hover: hover){ .iso-fig:hover{ --illos-hover: 1 } }
+.iso-fig:focus-visible, .iso-fig.is-active{ --illos-hover: 1 }
+.iso-fig:focus-visible{ outline: 2px solid var(--accent); outline-offset: 3px }
+.iso-fig{ -webkit-tap-highlight-color: transparent }
+/* Callout chips and their guides hide when the figure container gets narrow. */
+@container (max-width: 360px){
+  .iso-fig .lbl{ display:none }
+}

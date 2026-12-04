@@ -1,0 +1,76 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="nb-t nb-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="nb-t">Panel clinics appear on the map around you</title>
+  <desc id="nb-d">An isometric map tile. Your location pulses at the centre, panel-clinic pins drop in one by one, and the nearest one (0.4 km) lifts, turns teal and pulses with a ring.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes nb-tile{0%{opacity:0;translate:0 -12px;scale:.96}10%{opacity:1;translate:0 0;scale:1}100%{opacity:1;translate:0 0;scale:1}}
+    @keyframes nb-you{0%,6%{opacity:0;scale:.4}14%{opacity:1;scale:1}100%{opacity:1;scale:1}}
+    @keyframes nb-halo{0%,100%{opacity:.6;scale:1}50%{opacity:.25;scale:1.25}}
+    @keyframes nb-pop{0%,10%{opacity:0;translate:0 -18px;scale:.4}22%{opacity:1;translate:0 0;scale:1}88%{opacity:1;translate:0 0;scale:1}96%,100%{opacity:0;translate:0 -8px;scale:.5}}
+    @keyframes nb-near{0%,46%{opacity:0;translate:0 -18px;scale:.4}56%{opacity:1;translate:0 2px;scale:1.1}64%{translate:0 0;scale:1}88%{opacity:1}96%,100%{opacity:0;scale:.5}}
+    @keyframes nb-ring{0%,56%{opacity:0;scale:.5}64%{opacity:.5;scale:1}80%{opacity:0;scale:1.8}100%{opacity:0}}
+    @keyframes nb-call{0%,60%{opacity:0;translate:-8px 4px}70%{opacity:1;translate:0 0}88%{opacity:1}96%,100%{opacity:0}}
+    .tile{animation:nb-tile 6s cubic-bezier(.22,1,.36,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .youhalo{animation:nb-halo 2s ease-in-out infinite}
+    .you{animation:nb-you 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .pin{animation:nb-pop 6s cubic-bezier(.34,1.56,.64,1) infinite;animation-delay:calc(.25s + var(--i,0) * .3s);transform-box:fill-box;transform-origin:50% 100%}
+    .near{animation:nb-near 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:50% 100%}
+    .near-ring{animation:nb-ring 6s ease-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .iso-lead{animation:nb-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .tile,.you,.pin,.near,.iso-lead{opacity:1;translate:0 0;scale:1} .near-ring,.youhalo{opacity:0;animation:none} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <g class="tile">
+    <polygon class="fr" points="402,173 240,254 240,270 402,189"/>
+    <polygon class="fl" points="78,173 240,254 240,270 78,189"/>
+    <polygon class="ft" points="240,92 402,173 240,254 78,173"/>
+    <polygon class="ed2" points="240,92 402,173 240,254 78,173"/>
+    <path class="ed" d="M78 173 L78 189 M240 254 L240 270 M402 173 L402 189"/>
+    <path class="rd" d="M186 119 L348 200"/><path class="rd" d="M307.5 125.8 L145.5 206.8"/><path class="rd" d="M121.2 167.6 L353.4 170.3"/>
+  </g>
+  <g class="you"><circle class="youhalo" cx="240" cy="173" r="9" fill="none" stroke="var(--iso-line,#85867F)" stroke-width="1" vector-effect="non-scaling-stroke" opacity=".6"/><circle cx="240" cy="173" r="3.4" class="dot"/></g>
+  <g class="pin" style="--i:0">
+      <ellipse class="dot" cx="234.6" cy="129.8" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M234.6 129.8 L234.6 105.80000000000001"/>
+      <circle class="tl-s" cx="234.6" cy="105.80000000000001" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="234.6" cy="105.80000000000001" r="2.1"/>
+    </g><g class="pin" style="--i:1">
+      <ellipse class="dot" cx="321" cy="178.4" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M321 178.4 L321 154.4"/>
+      <circle class="tl-s" cx="321" cy="154.4" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="321" cy="154.4" r="2.1"/>
+    </g><g class="pin" style="--i:2">
+      <ellipse class="dot" cx="169.8" cy="170.3" rx="3.2" ry="1.7" opacity=".5"/>
+      <path class="tl-s" d="M169.8 170.3 L169.8 146.3"/>
+      <circle class="tl-s" cx="169.8" cy="146.3" r="5" fill="var(--iso-paper,#ECEEE8)"/>
+      <circle class="tl-f" cx="169.8" cy="146.3" r="2.1"/>
+    </g>
+  <ellipse class="dot" cx="275.1" cy="174.4" rx="3.6" ry="1.9" opacity=".5"/>
+    <circle class="near-ring tl-s" cx="275.1" cy="144.4" r="11" opacity="0"/>
+    <g class="near">
+      <path class="tl-s" d="M275.1 174.4 L275.1 144.4"/>
+      <circle class="tl-f" cx="275.1" cy="144.4" r="6.5"/>
+      <circle cx="275.1" cy="144.4" r="2.6" fill="var(--iso-paper,#ECEEE8)"/>
+    </g>
+  <g class="iso-lead"><path class="lead" d="M282.1 142.4 L345.1 110.4"/>
+    <circle class="dot" cx="282.1" cy="142.4" r="1.8"/>
+    <rect class="pill" x="341.1" y="94.4" width="86" height="22" rx="11"/>
+    <text class="iso-label" x="353.1" y="109.4">0.4 KM</text></g>
+</svg>

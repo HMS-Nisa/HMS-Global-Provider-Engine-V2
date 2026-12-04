@@ -1,0 +1,42 @@
+[
+  {
+    "slug": "home",
+    "bytes": 8240,
+    "cycle": 6
+  },
+  {
+    "slug": "nearby",
+    "bytes": 7570,
+    "cycle": 6
+  },
+  {
+    "slug": "category",
+    "bytes": 9014,
+    "cycle": 6
+  },
+  {
+    "slug": "filter",
+    "bytes": 8097,
+    "cycle": 6
+  },
+  {
+    "slug": "search",
+    "bytes": 8761,
+    "cycle": 6
+  },
+  {
+    "slug": "clinic",
+    "bytes": 8063,
+    "cycle": 6
+  },
+  {
+    "slug": "route",
+    "bytes": 6393,
+    "cycle": 6
+  },
+  {
+    "slug": "counter",
+    "bytes": 9168,
+    "cycle": 6
+  }
+]

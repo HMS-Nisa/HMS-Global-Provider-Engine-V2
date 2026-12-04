@@ -1,0 +1,71 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="fil-t fil-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="fil-t">Narrow the results with filters</title>
+  <desc id="fil-d">An isometric filter sheet slides up over a dimmed map. Two toggles switch on in teal and an Apply button pulses.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes f-sheet{0%{opacity:0;translate:0 46px}20%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+    @keyframes f-knob{0%,30%{translate:0 0}42%{translate:var(--kx) var(--ky)}100%{translate:var(--kx) var(--ky)}}
+    @keyframes f-on{0%,30%{opacity:0}44%{opacity:1}100%{opacity:1}}
+    @keyframes f-apply{0%,60%{scale:1}68%{scale:1.07}76%{scale:1}84%{scale:1.07}92%{scale:1}100%{scale:1}}
+    @keyframes f-call{0%,48%{opacity:0;translate:6px 0}60%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+    .sheet{animation:f-sheet 6s cubic-bezier(.22,1,.36,1) infinite}
+    .knob{animation:f-knob 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box}
+    .tog:nth-of-type(2) .knob{animation-delay:.9s}
+    .trackon{animation:f-on 6s ease-out infinite}
+    .tog:nth-of-type(2) .trackon{animation-delay:.9s}
+    .apply{animation:f-apply 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .iso-lead{animation:f-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .sheet,.iso-lead{opacity:1;translate:0 0} .knob{translate:var(--kx) var(--ky)} .trackon{opacity:1} .apply{scale:1} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <g style="opacity:.45">
+    <polygon class="ft" points="250,58 400,133 300,183 150,108"/>
+    <polygon class="ed" points="250,58 400,133 300,183 150,108"/>
+    <path class="rd" d="M217.5 74.3 L367.5 149.3"/><path class="rd" d="M325 95.5 L225 145.5"/>
+  </g>
+  <g class="sheet">
+    <polygon class="fr" points="327.5,161.8 245,203 245,219 327.5,177.8"/>
+    <polygon class="fl" points="110,135.5 245,203 245,219 110,151.5"/>
+    <polygon class="ft" points="192.5,94.3 327.5,161.8 245,203 110,135.5"/>
+    <polygon class="ed2" points="192.5,94.3 327.5,161.8 245,203 110,135.5"/>
+    <path class="ed" d="M110 135.5 L110 151.5 M245 203 L245 219 M327.5 161.8 L327.5 177.8"/>
+    <path class="ed" style="stroke-width:3;opacity:.6;stroke-linecap:round" d="M241.3 127.4 L261.3 137.4"/>
+    <g class="tog" style="--g:0">
+      <path class="ed2" style="stroke-width:1.8" d="M182.5 111.8 L225 133"/>
+      <path class="ed" style="stroke-width:7;opacity:.45;stroke-linecap:round" d="M250 145.5 L285 163"/>
+      <path class="trackon tl-s" style="stroke-width:7;opacity:0;stroke-linecap:round" d="M250 145.5 L285 163"/>
+      <circle class="knob" cx="256.3" cy="148.6" r="4.2" fill="var(--iso-paper,#ECEEE8)" stroke="var(--iso-ink,#4A4A44)" stroke-width="1.4" vector-effect="non-scaling-stroke" style="--kx:22.5;--ky:11.3"/>
+    </g><g class="tog" style="--g:1">
+      <path class="ed2" style="stroke-width:1.8" d="M163.8 121.1 L206.3 142.4"/>
+      <path class="ed" style="stroke-width:7;opacity:.45;stroke-linecap:round" d="M231.3 154.9 L266.3 172.4"/>
+      <path class="trackon tl-s" style="stroke-width:7;opacity:0;stroke-linecap:round" d="M231.3 154.9 L266.3 172.4"/>
+      <circle class="knob" cx="237.5" cy="158" r="4.2" fill="var(--iso-paper,#ECEEE8)" stroke="var(--iso-ink,#4A4A44)" stroke-width="1.4" vector-effect="non-scaling-stroke" style="--kx:22.5;--ky:11.3"/>
+    </g>
+    <g class="apply">
+    <path class="tl-s" style="stroke-width:14;stroke-linecap:round" d="M158.8 141.1 L233.8 178.6"/>
+    <path class="tl-f" style="stroke:none" d=""/>
+    <path d="M186.3 164.9 l4 4 l8 -9" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>
+  </g>
+  </g>
+  <g class="iso-lead"><path class="lead" d="M412 40 L267.5 154.3"/>
+    <circle class="dot" cx="267.5" cy="154.3" r="1.8"/>
+    <rect class="pill" x="376" y="24" width="96" height="22" rx="11"/>
+    <text class="iso-label" x="388" y="39">OPEN NOW</text></g>
+</svg>

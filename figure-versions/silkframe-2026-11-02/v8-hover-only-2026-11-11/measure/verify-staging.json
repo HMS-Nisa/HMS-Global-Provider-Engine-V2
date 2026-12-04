@@ -1,0 +1,256 @@
+{
+  "desktop_load_running": [],
+  "desktop_counts": {
+    "other:pl-in": "1 anims, t=1100",
+    "hero": "15 anims, t=0",
+    "li-home": "8 anims, t=0",
+    "li-nearby": "7 anims, t=0",
+    "li-category": "7 anims, t=0",
+    "li-filter": "8 anims, t=0",
+    "li-search": "11 anims, t=0",
+    "li-clinic": "8 anims, t=0",
+    "li-route": "4 anims, t=0",
+    "li-counter": "7 anims, t=0"
+  },
+  "hero_hover_running": [
+    "hero:15"
+  ],
+  "hero_settle_ms": 947,
+  "steps": [
+    {
+      "i": 1,
+      "hover_running": "li-home:8",
+      "leave_at_2.5s": {
+        "settle_ms": 435,
+        "path": "2583>2744>2889>3022>3141>3246>3337>3415>3480>3530>3567>3590>3600>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 418,
+        "path": "1000>840>694>562>444>340>250>173>111>62>28>2>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 34,
+        "path": "4200>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 2,
+      "hover_running": "li-nearby:7",
+      "leave_at_2.5s": {
+        "settle_ms": 340,
+        "path": "2617>2791>2931>3053>3159>3246>3315>3367>3402>3418>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 405,
+        "path": "1000>857>711>578>459>354>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 34,
+        "path": "4200>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 3,
+      "hover_running": "li-category:7",
+      "leave_at_2.5s": {
+        "settle_ms": 310,
+        "path": "2600>2774>2975>3085>3216>3280>3325>3352>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 400,
+        "path": "1000>857>711>579>459>354>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 35,
+        "path": "4200>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 4,
+      "hover_running": "li-filter:8",
+      "leave_at_2.5s": {
+        "settle_ms": 537,
+        "path": "2617>2795>2945>3086>3216>3336>3445>3543>3631>3709>3776>3833>3879>3915>3941>3956>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 405,
+        "path": "1000>857>711>578>460>354>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 34,
+        "path": "4200>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 5,
+      "hover_running": "li-search:11",
+      "leave_at_2.5s": {
+        "settle_ms": 705,
+        "path": "2583>2762>2917>3064>3202>3332>3455>3569>3675>3773>3863>3945>4019>4084>4142>4191>4233>4266>4292>4309>4318>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 403,
+        "path": "1000>857>710>578>459>354>262>184>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 276,
+        "path": "4200>4229>4252>4272>4295>4307>4314>4319>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 6,
+      "hover_running": "li-clinic:8",
+      "leave_at_2.5s": {
+        "settle_ms": 405,
+        "path": "2600>2776>2920>3049>3163>3262>3346>3415>3469>3507>3531>3540>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 402,
+        "path": "1000>857>711>579>459>354>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 34,
+        "path": "4200>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 7,
+      "hover_running": "li-route:4",
+      "leave_at_2.5s": {
+        "settle_ms": 837,
+        "path": "2600>2779>2936>3086>3229>3366>3495>3618>3734>3844>3947>4043>4132>4214>4290>4359>4422>4477>4526>4568>4604>4632>4654>4670>4678>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 406,
+        "path": "1000>857>711>578>460>355>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 271,
+        "path": "4200>4328>4424>4504>4570>4620>4655>4675>0",
+        "running_after": ""
+      }
+    },
+    {
+      "i": 8,
+      "hover_running": "li-counter:7",
+      "leave_at_2.5s": {
+        "settle_ms": 811,
+        "path": "2617>2797>2952>3102>3244>3379>3508>3629>3743>3850>3950>4044>4130>4209>4281>4347>4405>4456>4501>4538>4568>4592>4608>4618>0",
+        "running_after": ""
+      },
+      "leave_at_1s": {
+        "settle_ms": 404,
+        "path": "1000>857>711>579>460>354>263>185>121>70>33>10>0",
+        "running_after": ""
+      },
+      "leave_at_4.2s": {
+        "settle_ms": 270,
+        "path": "4200>4313>4397>4467>4524>4568>4599>4616>0",
+        "running_after": ""
+      }
+    }
+  ],
+  "hero_tab_focus_running": [
+    "hero:15"
+  ],
+  "hero_after_tab_away": [],
+  "focus_running": [
+    "li-home:8"
+  ],
+  "blur_running": [],
+  "desktop_overflow": 0,
+  "desktop_errors": [],
+  "reduced": {
+    "animations": 0,
+    "playing_classes": 0,
+    "hidden": 0
+  },
+  "nojs": {
+    "fig_rest": "paused",
+    "hero_rest": "paused",
+    "fig_hover": "running",
+    "fig_after": "paused"
+  },
+  "mobile390": {
+    "hoverNone": true,
+    "load_running": [],
+    "hint": "Each illustration plays as you scroll to it, then settles back.",
+    "max_playing_at_once": 1,
+    "played_while_scrolling": [
+      "hero",
+      "li-home",
+      "li-nearby",
+      "li-category",
+      "li-filter",
+      "li-search",
+      "li-clinic",
+      "li-route",
+      "li-counter"
+    ],
+    "centred_step3_running": [
+      "li-category:7"
+    ],
+    "after_scroll_on": [
+      "li-filter:8"
+    ],
+    "step3_t": [
+      0
+    ],
+    "hero_centred_running": [
+      "hero:13"
+    ],
+    "overflow": 0,
+    "errors": []
+  },
+  "mobile360": {
+    "hoverNone": true,
+    "load_running": [],
+    "hint": "Each illustration plays as you scroll to it, then settles back.",
+    "max_playing_at_once": 1,
+    "played_while_scrolling": [
+      "hero",
+      "li-home",
+      "li-nearby",
+      "li-category",
+      "li-filter",
+      "li-search",
+      "li-clinic",
+      "li-route",
+      "li-counter"
+    ],
+    "centred_step3_running": [
+      "li-category:7"
+    ],
+    "after_scroll_on": [
+      "li-filter:8"
+    ],
+    "step3_t": [
+      0
+    ],
+    "hero_centred_running": [
+      "hero:13"
+    ],
+    "overflow": 0,
+    "errors": []
+  }
+}

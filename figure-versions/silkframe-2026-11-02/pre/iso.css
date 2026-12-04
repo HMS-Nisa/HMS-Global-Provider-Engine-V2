@@ -1,0 +1,26 @@
+/* Shared palette + grid tokens for the Ferrow-style isometric step figures.
+   Warm-grey monochrome on the beige figure ground; one teal accent (the brand
+   --accent) reserved for each scene's live element. Each figure's own geometry
+   and @keyframes live inline in its SVG; these tokens keep the set consistent. */
+.iso-fig{
+  --iso-paper: var(--surface-2, #ECEEE8);
+  --iso-card:  #F5F6F2;
+  --iso-ink:   #4A4A44;                                             /* warm grey */
+  --iso-top:   color-mix(in srgb, var(--iso-ink) 12%, var(--iso-paper));
+  --iso-left:  color-mix(in srgb, var(--iso-ink) 24%, var(--iso-paper));
+  --iso-right: color-mix(in srgb, var(--iso-ink) 36%, var(--iso-paper));
+  --iso-line:  color-mix(in srgb, var(--iso-ink) 55%, var(--iso-paper));
+  --iso-teal:  var(--accent, #127A86);
+  --iso-teal-soft: color-mix(in srgb, var(--iso-teal) 15%, var(--iso-paper));
+  position: relative;
+  width: 100%;
+  container-type: inline-size;
+}
+.iso-fig .iso-illo{ display:block; width:100%; height:auto }
+/* Callout labels and leaders hide when the figure container gets narrow. */
+@container (max-width: 360px){
+  .iso-fig .iso-label, .iso-fig .iso-lead{ opacity:0 !important }
+}
+@media (prefers-reduced-motion: reduce){
+  .iso-fig *{ animation:none !important }
+}

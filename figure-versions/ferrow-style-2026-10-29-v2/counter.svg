@@ -1,0 +1,62 @@
+<svg class="iso-illo" viewBox="0 0 480 320" role="img" aria-labelledby="cnt-t cnt-d" xmlns="http://www.w3.org/2000/svg">
+  <title id="cnt-t">Show your e-card at the counter</title>
+  <desc id="cnt-d">An isometric membership card lifts, flips to reveal a QR code, a teal scanner bar sweeps across, and a teal check confirms.</desc>
+  <style>
+  @scope {
+    :scope *{ animation-play-state: var(--play, running); }
+    .ft{ fill: var(--iso-top, #D8DAD4) }
+    .fl{ fill: var(--iso-left, #C5C6C1) }
+    .fr{ fill: var(--iso-right, #B2B3AD) }
+    .rf{ fill: var(--iso-card, #F4F5F1) }
+    .ed{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .ed2{ fill:none; stroke: var(--iso-ink, #4A4A44); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .rd{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1.2; vector-effect:non-scaling-stroke; stroke-linecap:round; opacity:.6 }
+    .tl-f{ fill: var(--iso-teal, #127A86) }
+    .tl-s{ fill:none; stroke: var(--iso-teal, #127A86); stroke-width:1.8; vector-effect:non-scaling-stroke; stroke-linejoin:round; stroke-linecap:round }
+    .tl-soft{ fill: var(--iso-teal-soft, #C9DBD8) }
+    .lead{ fill:none; stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .dot{ fill: var(--iso-line, #85867F) }
+    .iso-label{ fill: var(--iso-ink, #4A4A44); font:500 12px/1 ui-monospace,SFMono-Regular,Menlo,monospace; letter-spacing:.08em }
+    .pill{ fill: var(--iso-paper, #ECEEE8); stroke: var(--iso-line, #85867F); stroke-width:1; vector-effect:non-scaling-stroke }
+    .riseg{ transform-box: fill-box; transform-origin: 50% 100%; }
+
+    @keyframes k-card{0%{opacity:0;translate:0 26px}12%{opacity:1;translate:0 0}100%{opacity:1;translate:0 0}}
+    @keyframes k-front{0%,30%{opacity:1;scale:1 1}38%{opacity:1;scale:0 1}40%,100%{opacity:0;scale:0 1}}
+    @keyframes k-back{0%,40%{opacity:0;scale:0 1}48%{opacity:1;scale:1 1}86%{opacity:1;scale:1 1}94%,100%{opacity:0;scale:1 1}}
+    @keyframes k-scan{0%,52%{opacity:0;translate:0 0}56%{opacity:.9}64%{opacity:.9;translate:0 46px}70%,100%{opacity:0;translate:0 46px}}
+    @keyframes k-chk{0%,72%{opacity:0;scale:0}82%{opacity:1;scale:1.15}88%{scale:1}92%{opacity:1}98%,100%{opacity:0;scale:.6}}
+    @keyframes k-call{0%,16%{opacity:0;translate:-6px 0}28%{opacity:1;translate:0 0}92%{opacity:1}100%{opacity:1;translate:0 0}}
+    .kcard{animation:k-card 6s ease-out infinite}
+    .front{animation:k-front 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .back{animation:k-back 6s ease-in-out infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .scan{animation:k-scan 6s ease-in-out infinite;transform-box:fill-box}
+    .chk{animation:k-chk 6s cubic-bezier(.34,1.56,.64,1) infinite;transform-box:fill-box;transform-origin:50% 50%}
+    .iso-lead{animation:k-call 6s ease-out infinite}
+    @media (prefers-reduced-motion:reduce){ .kcard,.iso-lead{opacity:1;translate:0 0} .front{opacity:0} .back{opacity:1;scale:1 1} .scan{opacity:0} .chk{opacity:1;scale:1} }
+    @media (prefers-reduced-motion: reduce){ :scope *{ animation:none !important } }
+  }</style>
+  <polygon class="fr" points="317.6,238.6 250,272.4 250,284.4 317.6,250.6"/>
+  <polygon class="fl" points="125.2,210 250,272.4 250,284.4 125.2,222"/>
+  <polygon class="ft" points="192.8,176.2 317.6,238.6 250,272.4 125.2,210"/>
+  <polygon class="ed2" points="192.8,176.2 317.6,238.6 250,272.4 125.2,210"/>
+  <path class="ed" d="M125.2 210 L125.2 222 M250 272.4 L250 284.4 M317.6 238.6 L317.6 250.6"/>
+  <g class="kcard">
+    <g class="face back">
+    <polygon class="rf" points="211,106.1 294.2,147.7 244.8,172.4 161.6,130.8"/>
+    <polygon class="ed2" points="211,106.1 294.2,147.7 244.8,172.4 161.6,130.8"/>
+    <polygon class="tl-f" points="224,117.8 229.7,120.6 224,123.5 218.3,120.6"/><polygon class="tl-f" points="231.3,121.4 237,124.3 231.3,127.1 225.6,124.3"/><polygon class="tl-f" points="245.8,128.7 251.5,131.6 245.8,134.4 240.2,131.6"/><polygon class="tl-f" points="260.4,136 266.1,138.8 260.4,141.7 254.7,138.8"/><polygon class="tl-f" points="216.7,121.4 222.4,124.3 216.7,127.1 211,124.3"/><polygon class="tl-f" points="231.3,128.7 237,131.6 231.3,134.4 225.6,131.6"/><polygon class="tl-f" points="245.8,136 251.5,138.8 245.8,141.7 240.2,138.8"/><polygon class="tl-f" points="253.1,139.6 258.8,142.5 253.1,145.3 247.4,142.5"/><polygon class="tl-f" points="216.7,128.7 222.4,131.6 216.7,134.4 211,131.6"/><polygon class="tl-f" points="224,132.4 229.7,135.2 224,138 218.3,135.2"/><polygon class="tl-f" points="238.6,139.6 244.2,142.5 238.6,145.3 232.9,142.5"/><polygon class="tl-f" points="202.2,128.7 207.8,131.6 202.2,134.4 196.5,131.6"/><polygon class="tl-f" points="216.7,136 222.4,138.8 216.7,141.7 211,138.8"/><polygon class="tl-f" points="224,139.6 229.7,142.5 224,145.3 218.3,142.5"/><polygon class="tl-f" points="238.6,146.9 244.2,149.8 238.6,152.6 232.9,149.8"/><polygon class="tl-f" points="209.4,139.6 215.1,142.5 209.4,145.3 203.8,142.5"/><polygon class="tl-f" points="224,146.9 229.7,149.8 224,152.6 218.3,149.8"/><polygon class="tl-f" points="231.3,150.6 237,153.4 231.3,156.2 225.6,153.4"/><polygon class="tl-f" points="187.6,136 193.3,138.8 187.6,141.7 181.9,138.8"/><polygon class="tl-f" points="209.4,146.9 215.1,149.8 209.4,152.6 203.8,149.8"/><polygon class="tl-f" points="224,154.2 229.7,157 224,159.9 218.3,157"/>
+  </g>
+    <g class="face front">
+    <polygon class="rf" points="211,106.1 294.2,147.7 244.8,172.4 161.6,130.8"/>
+    <polygon class="ed2" points="211,106.1 294.2,147.7 244.8,172.4 161.6,130.8"/>
+    <path class="ed2" style="stroke-width:2" d="M207.1 115.9 L256.5 140.6"/><path class="ed" style="stroke-width:1.6" d="M194.1 122.4 L230.5 140.6"/>
+    <polygon class="tl-soft" points="238.3,151 252.6,158.1 242.2,163.3 227.9,156.2"/><polygon class="tl-s" points="238.3,151 252.6,158.1 242.2,163.3 227.9,156.2"/>
+  </g>
+    <path class="scan tl-s" style="stroke-width:3;opacity:0" d="M208.4 107.4 L291.6 149"/>
+    <g class="chk"><circle class="tl-f" cx="227.9" cy="139.3" r="15"/><path d="M220.9 139.3 l5 5 l9 -11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" vector-effect="non-scaling-stroke"/></g>
+  </g>
+  <g class="iso-lead"><path class="lead" d="M96 40 L169.4 134.7"/>
+    <circle class="dot" cx="169.4" cy="134.7" r="1.8"/>
+    <rect class="pill" x="40" y="24" width="64" height="22" rx="11"/>
+    <text class="iso-label" x="52" y="39">E-CARD</text></g>
+</svg>
