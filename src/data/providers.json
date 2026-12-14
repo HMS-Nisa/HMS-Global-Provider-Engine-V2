@@ -8192,6 +8192,14 @@
 		"country": "INDONESIA"
 	},
 	{
+		"name": "Hoi An Clinic",
+		"serviceType": "GP",
+		"address": "62 Bà Triệu, Hội An, Đà Nẵng 560000, Vietnam",
+		"city": "HOI AN",
+		"province": "DA NANG",
+		"country": "VIETNAM"
+	},
+	{
 		"name": "Holistic Purwakarta, Rsu",
 		"serviceType": "Hospital",
 		"address": "JL. TERUSAN KAPTEN HALIM KM. 9 SALAM MULYA PURWAKARTA JAWA BARAT",
