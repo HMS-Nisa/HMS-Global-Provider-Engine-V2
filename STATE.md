@@ -33,6 +33,11 @@ _Last updated: 2026-10-21 (new UI live)_
   - `build-finder-data.mjs` — `npm run build-finder` regenerates
     `site/finder-data.js` (hospitals + specialist centres, currently 1,681)
     for the new Assistance site's finder.
+  - `sync-new-from-sheet.mjs` — `npm run sync-new`, add-only check of the
+    Google Sheet; skips rows in `src/data/sheet-ignore.json` (the 1,910
+    dropped when CJ's list was adopted). Runs daily at 09:00 MYT via the
+    "Sync new providers" GitHub Action, which commits and deploys on a
+    change (needs repo secret `CLOUDFLARE_API_TOKEN`).
   - `provider-store.mjs` — shared load/save/normalise helpers.
   - `convert-csv-to-json.mjs` — the one-off CSV→JSON conversion (done).
 

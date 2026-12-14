@@ -12,7 +12,8 @@
     "provider": "node scripts/provider.mjs",
     "build-finder": "node scripts/build-finder-data.mjs",
     "build-directory": "astro build && node scripts/build-directory.mjs",
-    "sync-xlsx": "node scripts/sync-xlsx.mjs"
+    "sync-xlsx": "node scripts/sync-xlsx.mjs",
+    "sync-new": "node scripts/sync-new-from-sheet.mjs"
   },
   "dependencies": {
     "@astrojs/sitemap": "^3.7.3",

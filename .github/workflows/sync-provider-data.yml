@@ -1,22 +1,24 @@
-name: Sync provider data
+name: Sync new providers
 
-# Pulls the upstream Google Sheet into src/data/providers.csv and commits the
-# diff only when something changed. The push triggers a Netlify rebuild.
+# Every morning, checks the Google Sheet for providers that are not yet in
+# the directory and, if it finds any, adds them, commits the change and
+# deploys the site to Cloudflare (global.healthmetrics.com).
 #
-# The daily schedule has been removed: the committed CSV is now the master and
-# is maintained directly from the panel export, not the sheet. The sheet has
-# diverged (older addresses, Turkey still listed), so an automatic sync would
-# overwrite the enriched addresses and re-add removed providers. This workflow
-# is kept for MANUAL dispatch only, and should only be run once the sheet has
-# been re-aligned with the committed CSV.
+# Add-only: scripts/sync-new-from-sheet.mjs never removes or edits a
+# provider, and skips the rows listed in src/data/sheet-ignore.json (those
+# dropped when CJ's master was adopted). It aborts without writing if the
+# sheet is unreadable or suddenly shows more than 50 new rows.
 #
-# sync-data.mjs refuses to write if the sheet stops being publicly readable or
-# parses to zero rows, so a bad upstream state fails the run instead of
-# committing garbage.
+# Needs the repository secret CLOUDFLARE_API_TOKEN (a Cloudflare API token
+# with the "Edit Cloudflare Workers" template, scoped to the HealthMetrics
+# account). Without it the check and commit still run, but the deploy step
+# fails, and GitHub emails the failure.
 #
-# Manual run: Actions tab -> "Sync provider data" -> Run workflow.
+# Manual run: Actions tab -> "Sync new providers" -> Run workflow.
 
 on:
+  schedule:
+    - cron: '0 1 * * *' # 09:00 Malaysia time
   workflow_dispatch:
 
 permissions:
@@ -34,22 +36,30 @@ jobs:
 
       - uses: actions/setup-node@v4
         with:
-          node-version: 20
+          node-version: 22
           cache: npm
 
       - run: npm ci
 
-      - run: npm run sync-data
+      - name: Check the sheet for new providers
+        id: sync
+        run: npm run sync-new
 
-      - name: Commit and push if data changed
+      - name: Rebuild the directory
+        if: steps.sync.outputs.added != '0'
+        run: npm run build-directory
+
+      - name: Commit and push
+        if: steps.sync.outputs.added != '0'
         run: |
-          if git diff --quiet -- src/data/providers.csv; then
-            echo "No change in provider data; nothing to commit."
-            exit 0
-          fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          count=$(node -e "const{parse}=require('csv-parse/sync');const fs=require('fs');console.log(parse(fs.readFileSync('src/data/providers.csv','utf8'),{columns:true,skip_empty_lines:true,trim:true}).length)")
-          git add src/data/providers.csv
-          git commit -m "Sync provider data from source sheet (${count} providers)"
+          git add src/data/providers.json site/directory
+          git commit -m "Add ${{ steps.sync.outputs.added }} new provider(s) from the source sheet"
           git push
+
+      - name: Deploy to Cloudflare
+        if: steps.sync.outputs.added != '0'
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: npx -y wrangler@4 deploy
