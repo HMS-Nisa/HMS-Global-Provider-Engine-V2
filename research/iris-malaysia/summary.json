@@ -1,0 +1,82 @@
+{
+  "iris_query_id": "bada0524-afd0-4712-92a0-7d8fb1a123e6",
+  "iris_visibility_query_id": "31e7832d-18c0-4659-ab03-3eac03a37536",
+  "retrieved": "2026-12-15",
+  "iris_rows": 9312,
+  "iris_visibility_rows": 9299,
+  "records_total": 1855,
+  "by_group": {
+    "pilot": 50,
+    "wave1": 112,
+    "untouched": 1693
+  },
+  "unresolved": {
+    "total": 1760,
+    "Needs check": 1745,
+    "Ready": 12,
+    "Unmatched": 3
+  },
+  "unresolved_by_prior": {
+    "untouched": {
+      "Needs check": 1679,
+      "Unmatched": 3,
+      "Ready": 11
+    },
+    "not_found": {
+      "Needs check": 59,
+      "Ready": 1
+    },
+    "ambiguous": {
+      "Needs check": 7
+    }
+  },
+  "validation": {
+    "total": 95,
+    "Needs check": 94,
+    "Ready": 1
+  },
+  "validation_web_vs_iris": {
+    "agrees": 78,
+    "conflict": 16,
+    "no single Iris record to compare": 1
+  },
+  "validation_reasons": {
+    "LOCATOR_OFF": 53,
+    "INACTIVE+LOCATOR_OFF": 18,
+    "LOCATOR_OFF+CONFLICTS_WEB_RESULT": 11,
+    "INACTIVE": 5,
+    "INACTIVE+LOCATOR_OFF+CONFLICTS_WEB_RESULT": 3,
+    "MULTI_BRANCH": 2,
+    "INACTIVE+CONFLICTS_WEB_RESULT": 2,
+    "Ready": 1
+  },
+  "needs_check_reasons": {
+    "LOCATOR_OFF": 1220,
+    "INACTIVE+LOCATOR_OFF": 369,
+    "INACTIVE": 192,
+    "MULTI_BRANCH": 39,
+    "LOCATOR_OFF+CONFLICTS_WEB_RESULT": 11,
+    "INACTIVE+LOCATOR_OFF+CONFLICTS_WEB_RESULT": 3,
+    "INACTIVE+CONFLICTS_WEB_RESULT": 2,
+    "NAME_VARIANT_ONLY": 2,
+    "INACTIVE+LOCATOR_OFF+TRAINING_NOT_SET": 1
+  },
+  "ready_methods": {
+    "exact_location_name": 13
+  },
+  "ready_confidence": {
+    "high": 13
+  },
+  "ready_panel_types": {
+    "Hospital": 1,
+    "GP": 12
+  },
+  "needs_check_inactive_exact": 567,
+  "needs_check_locator_off": 1604,
+  "needs_check_locator_off_only": 1220,
+  "locator_off_changed_by": {
+    "HealthMetrics staff": 1172,
+    "System": 38,
+    "unknown": 10
+  }
+}
