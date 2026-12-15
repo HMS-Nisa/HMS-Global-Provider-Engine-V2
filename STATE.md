@@ -38,6 +38,14 @@ _Last updated: 2026-10-21 (new UI live)_
     dropped when CJ's list was adopted). Runs daily at 09:00 MYT via the
     "Sync new providers" GitHub Action, which commits and deploys on a
     change (needs repo secret `CLOUDFLARE_API_TOKEN`).
+  - **Publication gate (2026-12-15, `docs/sync-gate.md`)** — `sync-new`
+    adds only complete rows (name, country, city, state, address with
+    postcode, GP/Hospital/Dental/Specialist); incomplete rows are held in
+    `src/data/sync-holds.json` until `npm run resolve-holds -- --iris <extract>`
+    enriches them from Iris (one active, complete branch only). Each run
+    writes `docs/sync-reports/` (live, Iris-filled, held, CJ gaps).
+    `npm test` covers the rules with dry runs. Never run `sync-data`
+    against the Sheet.
   - `provider-store.mjs` — shared load/save/normalise helpers.
   - `convert-csv-to-json.mjs` — the one-off CSV→JSON conversion (done).
 
