@@ -11120,6 +11120,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik & Surgeri (Shah Alam)",
+		"serviceType": "GP",
+		"address": "10, JALAN 17/21, SEKSYEN 17, 40200 SHAH ALAM, SELANGOR",
+		"city": "SHAH ALAM",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik & Surgeri Ar Razi Chemor",
 		"serviceType": "GP",
 		"address": "NO 3 GROUND FLOOR, JLN BESAR CHEMOR",
@@ -11172,6 +11180,14 @@
 		"serviceType": "GP",
 		"address": "NO 27, JALAN TELUK PULAI, 41100 KLANG, SELANGOR",
 		"city": "KLANG",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik & Surgeri Elan",
+		"serviceType": "GP",
+		"address": "26, JALAN UTAS A 15/A, SEKSYEN 15, 40200 SHAH ALAM, SELANGOR",
+		"city": "SHAH ALAM",
 		"province": "SELANGOR",
 		"country": "MALAYSIA"
 	},
@@ -16488,6 +16504,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik C. S. Chin Sdn Bhd",
+		"serviceType": "GP",
+		"address": "49, JALAN TEMERLOH, 28400 MENTAKAB, PAHANG",
+		"city": "MENTAKAB",
+		"province": "PAHANG",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik C. S. Ooi",
 		"serviceType": "GP",
 		"address": "NO. 55, SEBERANG JALAN PUTRA 05150 ALOR SETAR KEDAH",
@@ -17125,6 +17149,14 @@
 		"address": "PARK PLACE 1, 6-G, JALAN PP1/1, CYBERSOUTH",
 		"city": "DENGKIL",
 		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Catterall, Khoo & Raja Malek (Bangunan Ming)",
+		"serviceType": "GP",
+		"address": "LOBBY FLOOR, BANGUNAN MING, JALAN BUKIT NANAS, 50250 KUALA LUMPUR, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+		"city": "KUALA LUMPUR",
+		"province": "WILAYAH PERSEKUTUAN KUALA LUMPUR",
 		"country": "MALAYSIA"
 	},
 	{
@@ -25088,6 +25120,30 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik Johor 16 Jam",
+		"serviceType": "GP",
+		"address": "NO 135 (GROUND FLOOR), JALAN JELUTONG 1, TAMAN DESARU UTAMA, 81930 BANDAR PENAWAR, JOHOR",
+		"city": "BANDAR PENAWAR",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Johor 16 Jam",
+		"serviceType": "GP",
+		"address": "NO.11 (GROUND FLOOR) JALAN SETIA TROPIKA 1/30, TAMAN SETIA TROPIKA., 81200 JOHOR BAHRU",
+		"city": "JOHOR BAHRU",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Johor 16 Jam",
+		"serviceType": "GP",
+		"address": "NO 8(GF), JALAN JOHAR 3/2, TAMAN DESA CEMERLANG, 81800 ULU TIRAM, JOHOR",
+		"city": "ULU TIRAM",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik Johor 16 Jam (Segamat)",
 		"serviceType": "GP",
 		"address": "NO 40-G, JALAN GENUANG KAMPUNG, KAMPUNG ABDULLAH",
@@ -27216,6 +27272,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik Ling",
+		"serviceType": "GP",
+		"address": "112, JALAN SS 24/2, TAMAN MEGAH, 47301 PETALING JAYA, SELANGOR",
+		"city": "PETALING JAYA",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik Ling & Surgeri",
 		"serviceType": "GP",
 		"address": "16, JALAN SULTANAH, KAMPUNG MASJID LAMA",
@@ -27632,6 +27696,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik Malaysia (Pasir Gudang)",
+		"serviceType": "GP",
+		"address": "10 JALAN 10/2, UNIT PERJIRANAN10, 81700 PASIR GUDANG, JOHOR",
+		"city": "PASIR GUDANG",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik Malaysia Dan Surgeri (Alam Medic)",
 		"serviceType": "GP",
 		"address": "NO 35, JALAN BUNGA TANJUNG 9C, TAMAN PUTRA,",
@@ -27661,6 +27733,14 @@
 		"address": "NO 8-A JALAN BESAR, 70300 MAMBAU.",
 		"city": "SEREMBAN",
 		"province": "NEGERI SEMBILAN",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Manalan",
+		"serviceType": "GP",
+		"address": "723 & 725 JALAN KUALA KANGSAR, TAMAN TASEK JAYA, 31400 IPOH, PERAK",
+		"city": "IPOH",
+		"province": "PERAK",
 		"country": "MALAYSIA"
 	},
 	{
@@ -32512,6 +32592,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik Ng & Lee (Jalan Ampang)",
+		"serviceType": "GP",
+		"address": "377 JALAN AMPANG, 4TH MILE, 50450 KUALA LUMPUR, WILAYAH PERSEKUTUAN KUALA LUMPUR",
+		"city": "KUALA LUMPUR",
+		"province": "WILAYAH PERSEKUTUAN KUALA LUMPUR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik Ng & Lee (Jalan Pudu)",
 		"serviceType": "GP",
 		"address": "462 & 464 JALAN PUDU",
@@ -32715,6 +32803,14 @@
 		"name": "Klinik Ng Sendirian (Bandar Baru Bangi)",
 		"serviceType": "GP",
 		"address": "5, JALAN 1/8C, SEKSYEN 1",
+		"city": "BANDAR BARU BANGI",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Ng Sendirian (Bangi Industrial Estate)",
+		"serviceType": "GP",
+		"address": "LOT 4 JLN P/6, BANGI INDUSTRIAL ESTATE, 43650 BANDAR BARU BANGI, SELANGOR",
 		"city": "BANDAR BARU BANGI",
 		"province": "SELANGOR",
 		"country": "MALAYSIA"
@@ -41872,6 +41968,22 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Klinik Pusrawi (Kompleks Amaniah)",
+		"serviceType": "GP",
+		"address": "G4, TANAH WAKAF MASJID AMANIAH, HARTA MAIS MUKIM BATU, SETAPAK, RAWANG, 68100 BATU CAVES, SELANGOR",
+		"city": "BATU CAVES",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Pusrawi (Seremban 2)",
+		"serviceType": "GP",
+		"address": "NO 84, TINGKAT BAWAH, JALAN S2 B19, PUSAT PERDAGANGAN CENTRIO, SEREMBAN 2, 70300 SEREMBAN, NEGERI SEMBILAN",
+		"city": "SEREMBAN",
+		"province": "NEGERI SEMBILAN",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Klinik Pusrawi (Wisma Baitulma)",
 		"serviceType": "GP",
 		"address": "NO.132-138, WISMA BAITULMA, 5 JALAN SULTAN AZLAN SHAH",
@@ -43661,6 +43773,14 @@
 		"address": "4703 JALAN TS 1/1, TAMAN SEMARAK",
 		"city": "NILAI",
 		"province": "NEGERI SEMBILAN",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Salak (Uniten)",
+		"serviceType": "GP",
+		"address": "LOT 1, PUSAT KOMERSIL UNITEN, KM7 JALAN KAJANG-PUCHONG, 43009 KAJANG, SELANGOR",
+		"city": "KAJANG",
+		"province": "SELANGOR",
 		"country": "MALAYSIA"
 	},
 	{
@@ -46917,6 +47037,14 @@
 		"address": "27, LORONG 1, TAMAN SUTERA BATU 2",
 		"city": "SUNGAI PETANI",
 		"province": "KEDAH",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Klinik Thomas (Silibin)",
+		"serviceType": "GP",
+		"address": "58, PERSIARAN SILIBIN UTARA, KAWASAN PERKILANGAN JELAPANG, 30020 IPOH, PERAK",
+		"city": "IPOH",
+		"province": "PERAK",
 		"country": "MALAYSIA"
 	},
 	{
@@ -50600,6 +50728,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Kumpulan Medic (University Of Nottingham (Unim))",
+		"serviceType": "GP",
+		"address": "UNIVERSITY OF NOTTHINGHAM, JALAN BROGA, 43500 SEMENYIH, SELANGOR",
+		"city": "SEMENYIH",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Kumpulan Medik Al Azhim (Bukit Baru)",
 		"serviceType": "GP",
 		"address": "B-005, JALAN BUKIT BARU, KAMPUNG SOLOK MUSAI",
@@ -53429,6 +53565,14 @@
 		"address": "GLOMAC CYBERJAYA, BLOCK B, B-08 & B-09 (GROUND FLOOR), JALAN GC3",
 		"city": "CYBERJAYA",
 		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Megaklinik Zahran (Putrajaya)",
+		"serviceType": "GP",
+		"address": "N0. 104 & 106,JALAN DIPLOMATIK NADI 15,PRESINT 15, 62050 PUTRAJAYA, WILAYAH PERSEKUTUAN PUTRAJAYA",
+		"city": "PUTRAJAYA",
+		"province": "WILAYAH PERSEKUTUAN PUTRAJAYA",
 		"country": "MALAYSIA"
 	},
 	{
@@ -58664,6 +58808,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Poliklinik Al-Amin (Ayer Keroh)",
+		"serviceType": "GP",
+		"address": "NO.21, JALAN KOMERSIAL TAKH 2, TAMAN AYER KEROH HEIGHTS, AYER KEROH, 75450 AYER KEROH, MELAKA",
+		"city": "AYER KEROH",
+		"province": "MELAKA",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Poliklinik Al-Amin (Batu Pahat)",
 		"serviceType": "GP",
 		"address": "NO 6-1 TINGKAT BAWAH, JALAN TIMUN, TAMAN ANGGERIK",
@@ -59301,6 +59453,14 @@
 		"address": "NO.95, GROUND FLOOR, JALAN PERDAGANGAN 1, PUSAT PERDAGANGAN BUKIT GAMBIR",
 		"city": "BUKIT GAMBIR",
 		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Poliklinik Bagan",
+		"serviceType": "GP",
+		"address": "75, JALAN TERENGGANU, TAMAN FREE SCHOOL, 11600 JELUTONG, PULAU PINANG",
+		"city": "JELUTONG",
+		"province": "PULAU PINANG",
 		"country": "MALAYSIA"
 	},
 	{
@@ -61768,6 +61928,22 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Poliklinik I-Care",
+		"serviceType": "GP",
+		"address": "LOT PT 33220 JALAN JERING, PANDAMARAN, 42000 PELABUHAN KLANG, SELANGOR",
+		"city": "PELABUHAN KLANG",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "POLIKLINIK i-CARE",
+		"serviceType": "GP",
+		"address": "1G, LORONG SAMARINDA 31/KS7, TAMAN MAZNAH, 41000 KLANG, SELANGOR",
+		"city": "KLANG",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Poliklinik Ibnu Sina (Kemaman)",
 		"serviceType": "GP",
 		"address": "LOT 5832-A, RUMAH KEDAI MARA KUBANG KURUS,",
@@ -62413,6 +62589,14 @@
 		"address": "NO 715, JALAN KUALA KANGSAR TAMAN TASEK JAYA,",
 		"city": "IPOH",
 		"province": "PERAK",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Poliklinik Leena Zeidi",
+		"serviceType": "GP",
+		"address": "NO 48, BLOCK D, KCP FASA 1, JALAN LEBAI SARAS, 24000 CUKAI, TERENGGANU",
+		"city": "CUKAI",
+		"province": "TERENGGANU",
 		"country": "MALAYSIA"
 	},
 	{
@@ -63360,6 +63544,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Poliklinik Nur Fatimah",
+		"serviceType": "GP",
+		"address": "NO. 141-G, JALAN LU 2/2, TAMAN LANGAT UTAMA, BUKIT CHANGGANG, 42700 BANTING, SELANGOR",
+		"city": "BANTING",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Poliklinik Nur Fatimah (Bandar Baru Nilai)",
 		"serviceType": "GP",
 		"address": "PT 10862, JALAN BBN 6/1B, TAMAN DESA CEMPAKA, BANDAR BARU NILAI",
@@ -63421,6 +63613,14 @@
 		"address": "NO LOT 60812( PT 6624) TINGKAT BAWAH, WISMA SURIA DATO ZAINAL,",
 		"city": "KAMPUNG RAJA",
 		"province": "TERENGGANU",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Poliklinik Optima Pasir Puteh",
+		"serviceType": "GP",
+		"address": "PT2284-GROUND FLOOR, KG BANGGOL KERIAN, BANDAR BARU PASIR PUTEH, KELANTAN, 16800 PASIR PUTEH",
+		"city": "PASIR PUTEH",
+		"province": "KELANTAN",
 		"country": "MALAYSIA"
 	},
 	{
@@ -64656,6 +64856,14 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Poliklinik Seri Indah",
+		"serviceType": "GP",
+		"address": "16-G, JALAN PERMATANG DAMAR LAUT, TAMAN PERMATANG INDAH, 11960 BATU MAUNG, PULAU PINANG",
+		"city": "BATU MAUNG",
+		"province": "PULAU PINANG",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Poliklinik Seri Mas",
 		"serviceType": "GP",
 		"address": "1-0-1 AMBER TOWER, SERI MAS CONDOMINIUM, \nJLN 4/89A, BATU 3 1/2 CHERAS",
@@ -65360,6 +65568,22 @@
 		"country": "MALAYSIA"
 	},
 	{
+		"name": "Poliklinik Utama (Muar)",
+		"serviceType": "GP",
+		"address": "NO. 5-13 & 5-14 (GROUND FLOOR), JALAN IBRAHIM, 84000 MUAR, JOHOR",
+		"city": "MUAR",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Poliklinik Utama (Muar)",
+		"serviceType": "GP",
+		"address": "JALAN IBRAHIM, TAMAN SRI TANJUNG, 84000 MUAR, JOHOR",
+		"city": "MUAR",
+		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
 		"name": "Poliklinik V-Cure",
 		"serviceType": "GP",
 		"address": "NO 22, GROUND FLOOR, JALAN JOHAR 4, TAMAN DESA CEMERLANG, ULU TIRAM",
@@ -65837,6 +66061,14 @@
 		"address": "TAMAN PELANGI INDAH, 81800 ULU TIRAM, JOHOR",
 		"city": "ULU TIRAM",
 		"province": "JOHOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Polyclinic Putramedic",
+		"serviceType": "GP",
+		"address": "NO 2, TINGKAT BAWAH, JALAN TUNKU ABIDAH, 09000 KULIM, KEDAH",
+		"city": "KULIM",
+		"province": "KEDAH",
 		"country": "MALAYSIA"
 	},
 	{
@@ -68828,6 +69060,14 @@
 		"serviceType": "GP",
 		"address": "24, JLN 1/3, TAMAN SERI JAROMAS",
 		"city": "JENJAROM",
+		"province": "SELANGOR",
+		"country": "MALAYSIA"
+	},
+	{
+		"name": "Qualitas Health Klinik Medequine",
+		"serviceType": "GP",
+		"address": "NO 11-G,JALAN EQUINE 1A, TAMAN EQUINE, 43300 SERI KEMBANGAN, SELANGOR",
+		"city": "SERI KEMBANGAN",
 		"province": "SELANGOR",
 		"country": "MALAYSIA"
 	},
