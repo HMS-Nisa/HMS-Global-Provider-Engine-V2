@@ -1,6 +1,6 @@
-# Daily sync report: 2026-12-23
+# Daily sync report: 2026-12-24
 
-- Run: 2026-12-23T14:44:18+08:00
+- Run: 2026-12-24T14:53:29+08:00
 - Source: Google Sheet 1KgN-6huSau90xLvkQ-7e2oQwhdexdqGD5n0vz3SYfFM (gid 1218302279)
 - Provider-level data only (clinic names, types, addresses). No member or patient data.
 
